@@ -10,11 +10,11 @@
 
 Name:		libgedit-gtksourceview
 Version:	299.8.0
-Release:	2
+Release:	3
 Summary:	Gedit source code editing widget
 Group:		Graphical desktop/GNOME
 License:	LGPLv2+
-URL:		https://github.com/gedit-technology/libgedit-gtksourceview
+URL:		https://gitlab.gnome.org/World/gedit/libgedit-gtksourceview
 #Source0:	https://gedit-technology.net/tarballs/libgedit-gtksourceview/libgedit-gtksourceview-%{version}.tar.xz
 Source0:  https://gitlab.gnome.org/World/gedit/libgedit-gtksourceview/-/archive/%{version}/libgedit-gtksourceview-%{version}.tar.bz2
 
